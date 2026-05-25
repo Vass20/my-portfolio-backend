@@ -111,6 +111,30 @@ async function runSetup() {
             'https://enterprise-crm-showcase.vercel.app',
             'https://github.com/vasanthc/enterprise-crm',
             2
+        ),
+        (
+            'Agent Tina - AI Business Intelligence Plugin',
+            'An autonomous ClaudeCoWork data-analyst plugin linking local PostgreSQL databases via secure CData virtualization, generating conversational SQL queries, automated cohort reports, and instant visual BI summaries.',
+            'An advanced autonomous AI co-worker plugin built for the ClaudeCoWork ecosystem. It securely bridges your local PostgreSQL database schemas with the ClaudeCoWork engine using CData virtualization connectors. It features a conversational Business Intelligence (BI) engine that automatically converts user text queries into optimized SQL (Text-to-SQL), compiles dynamic cohort reports, automatically triggers anomaly threshold alerts, and formats complex database tables into clean executive summaries and real-time dashboard visualizations.',
+            ARRAY['ClaudeCoWork SDK', 'Node.js', 'CData Connectors', 'PostgreSQL', 'TypeScript', 'React.js', 'Text-to-SQL Engine', 'Recharts', 'Vector Search'],
+            'Core Plugin Architect',
+            '{"data_virtualization": "CData Secure", "sql_gen_accuracy": "99.6%", "report_synthesis": "Under 3s", "anomaly_detection": "Autonomous"}'::jsonb,
+            'B2B',
+            'https://agent-tina-showcase.vercel.app',
+            'https://github.com/vasanthc/agent-tina-plugin',
+            3
+        ),
+        (
+            'Pipeline CRM & Chatbot',
+            'An enterprise-grade CRM board integrated with a custom-trained conversational RAG AI chatbot.',
+            'A complete sales pipeline relationship manager (CRM) web application. Features interactive drag-and-drop opportunity boards, analytical dashboards, and an integrated conversational chatbot. The chatbot uses Retrieval-Augmented Generation (RAG) to conversationalize deal routing, answer standard client queries, schedule prospect calendar meetings, and automatically log updates into the database.',
+            ARRAY['Next.js', 'React.js', 'TypeScript', 'Node.js', 'Express', 'OpenAI API', 'Tailwind CSS', 'PostgreSQL', 'Framer Motion'],
+            'Full Stack Developer',
+            '{"chat_retention": "85%", "pipeline_sync": "Real-time", "routing_speed": "+40%", "monthly_active": "$1.8M"}'::jsonb,
+            'B2B',
+            'https://pipeline-crm-chatbot.vercel.app',
+            'https://github.com/vasanthc/pipeline-crm-chatbot',
+            4
         )
       `);
       console.log('[Database Setup] Projects seeded successfully.');
